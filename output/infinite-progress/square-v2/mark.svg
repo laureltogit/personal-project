@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img" aria-label="无限进步">
+<title>无限进步</title>
+<defs><linearGradient id="loop" gradientUnits="userSpaceOnUse" x1="12" y1="15" x2="197" y2="89"><stop stop-color="#FFE390"/><stop offset=".31" stop-color="#FF9462"/><stop offset=".51" stop-color="#FF94A5"/><stop offset=".73" stop-color="#EA9EFA"/><stop offset="1" stop-color="#AD9CFF"/></linearGradient><linearGradient id="tone0" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFE390"/><stop offset=".55" stop-color="#FF9961"/><stop offset="1" stop-color="#FF7266"/></linearGradient>
+<linearGradient id="tone1" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFB6DD"/><stop offset=".55" stop-color="#DE95FF"/><stop offset="1" stop-color="#AD9CFF"/></linearGradient>
+<linearGradient id="tone2" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#84B4FF"/><stop offset=".55" stop-color="#6FD4FF"/><stop offset="1" stop-color="#65F0DE"/></linearGradient>
+<linearGradient id="tone3" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#82EAD2"/><stop offset=".55" stop-color="#B5ED93"/><stop offset="1" stop-color="#F2F680"/></linearGradient></defs>
+<rect width="256" height="256" rx="75.0345" fill="#292B27"/>
+<g transform="translate(128 128) scale(.84) translate(-128 -128)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(30 25) skewX(-6)" stroke="url(#tone0)"><path d="M88 65 C72 81 60 89 45 89 C23 89 7 72 7 50 C7 28 22 11 45 11 C64 11 77 23 103 50 C129 77 142 89 161 89 C184 89 199 72 199 50 C199 28 183 11 161 11 C146 11 134 19 118 35" stroke-width="10" stroke="url(#loop)"/></g>
+<g transform="translate(30 131) skewX(-6)" stroke="url(#tone2)"><path d="M7 34 L22 49 L7 64" stroke-width="9.3" stroke="#FAF9F6"/>
+<path d="M37 24 H91" stroke-width="9.2"/>
+<path d="M37 48 H88" stroke-width="9.2"/>
+<path d="M56 9 L47 68" stroke-width="9.6"/>
+<path d="M80 9 L71 68" stroke-width="9.6"/>
+<path d="M16 77 Q23 88 43 88 H60" stroke-width="9.5"/>
+<path d="M78 88 H93" stroke-width="9.5" stroke="#FFA375"/></g>
+<g transform="translate(136 131) skewX(-6)" stroke="url(#tone3)"><path d="M22 22 V41" stroke-width="9"/>
+<path d="M50 8 V62" stroke-width="9.5"/>
+<path d="M50 18 H79" stroke-width="9.5"/>
+<path d="M8 41 H92" stroke-width="9.5"/>
+<path d="M27 57 L12 71" stroke-width="9"/>
+<path d="M87 58 Q60 90 18 90" stroke-width="10"/></g>
+</g></svg>

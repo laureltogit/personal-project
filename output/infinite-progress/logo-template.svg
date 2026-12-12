@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="200" viewBox="0 0 640 200" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">无限进步</title>
+  <desc id="logo-desc">终端图标旁，橙色光标逐字敲出无限进步，停留后循环。</desc>
+  <style>
+    .letters { clip-path: inset(0 0 0 0); animation: type 4.8s step-end infinite; }
+    .cursor { animation: move 4.8s step-end infinite, blink .64s step-end infinite; }
+    @keyframes type {
+      0% { clip-path: inset(0 100% 0 0); }
+      16.6667% { clip-path: inset(0 75% 0 0); }
+      22.5% { clip-path: inset(0 50% 0 0); }
+      28.3333% { clip-path: inset(0 25% 0 0); }
+      34.1667% { clip-path: inset(0 0 0 0); }
+      93.3333%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+    @keyframes move {
+      0% { transform: translateX(0); }
+      16.6667% { transform: translateX(40px); }
+      22.5% { transform: translateX(80px); }
+      28.3333% { transform: translateX(120px); }
+      34.1667% { transform: translateX(160px); }
+      93.3333%, 100% { transform: translateX(0); }
+    }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.001%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .letters { animation: none; }
+      .cursor { animation: none; transform: translateX(160px); }
+    }
+  </style>
+  <rect width="640" height="200" fill="__BACKGROUND__"/>
+  <image x="180" y="62" width="78" height="75" xlink:href="data:image/png;base64,__LOGO__"/>
+  <svg x="268" y="65" width="160" height="64" viewBox="0 0 160 64" overflow="visible">
+    <g class="letters" fill="#292A26" font-family="Microsoft YaHei UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="400">
+      <text y="48" x="0 40 80 120">无限进步</text>
+    </g>
+  </svg>
+  <rect class="cursor" x="268" y="120" width="14" height="3" rx="1.5" fill="#D98968"/>
+</svg>

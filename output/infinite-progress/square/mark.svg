@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img" aria-label="无限进步">
+<title>无限进步</title>
+<defs><linearGradient id="tone0" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFE390"/><stop offset=".55" stop-color="#FF9961"/><stop offset="1" stop-color="#FF7266"/></linearGradient>
+<linearGradient id="tone1" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFB6DD"/><stop offset=".55" stop-color="#DE95FF"/><stop offset="1" stop-color="#AD9CFF"/></linearGradient>
+<linearGradient id="tone2" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#84B4FF"/><stop offset=".55" stop-color="#6FD4FF"/><stop offset="1" stop-color="#65F0DE"/></linearGradient>
+<linearGradient id="tone3" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#82EAD2"/><stop offset=".55" stop-color="#B5ED93"/><stop offset="1" stop-color="#F2F680"/></linearGradient></defs>
+<rect width="256" height="256" rx="75.0345" fill="#292B27"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(25 26)" stroke="url(#tone0)"><path d="M18 14 H84" stroke-width="14"/>
+<path d="M8 43 H92" stroke-width="14"/>
+<path d="M48 15 C48 57 37 78 9 90" stroke-width="15"/>
+<path d="M56 46 V78 Q56 89 67 89 H79 Q91 89 91 76" stroke-width="14"/></g>
+<g transform="translate(131 26)" stroke="url(#tone1)"><path d="M8 91 V17 Q8 10 15 10 H27 Q34 10 31 19 L24 40 Q23 43 26 46 C38 61 33 72 23 72" stroke-width="11.8"/>
+<path d="M49 50 H87 V18 Q87 10 79 10 H49 V91 L63 85" stroke-width="12.5"/>
+<path d="M50 30 H85" stroke-width="10.2"/>
+<path d="M92 64 L78 74" stroke-width="10.7"/>
+<path d="M65 51 Q70 78 92 90" stroke-width="12.5"/></g>
+<g transform="translate(25 130)" stroke="url(#tone2)"><path d="M10 12 L20 21" stroke-width="13"/>
+<path d="M37 22 H89" stroke-width="12.3"/>
+<path d="M33 47 H93" stroke-width="12.5"/>
+<path d="M50 8 V42 Q50 61 38 70" stroke-width="12.5"/>
+<path d="M76 8 V70" stroke-width="13"/>
+<path d="M7 43 L21 57 L7 71" stroke-width="12" stroke="#FAF9F6"/>
+<path d="M19 79 Q26 89 44 89 H58" stroke-width="13"/>
+<path d="M76 89 H91" stroke-width="12" stroke="#FFA375"/></g>
+<g transform="translate(131 130)" stroke="url(#tone3)"><path d="M25 19 V42" stroke-width="13.5"/>
+<path d="M51 8 V42" stroke-width="13.5"/>
+<path d="M51 20 H85" stroke-width="12.5"/>
+<path d="M8 43 H92" stroke-width="13"/>
+<path d="M51 44 V65" stroke-width="13"/>
+<path d="M28 59 L12 72" stroke-width="12"/>
+<path d="M85 60 Q60 91 16 91" stroke-width="14"/></g>
+</g></svg>

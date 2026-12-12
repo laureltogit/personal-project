@@ -1,0 +1,51 @@
+-- 种子数据（INSERT IGNORE 可重复执行；管理员账号由后端启动时自动初始化 admin/admin123）
+INSERT IGNORE INTO site_config (id, config_key, config_value) VALUES
+(1, 'profile', '{"name":"陈昊","handle":"chenhao-dev","role":["全栈工程师","后端开发者","开源爱好者","终身学习者"],"tagline":"用代码把想法变成可交付的产品","bio":"4 年互联网研发经验，专注高并发后端与现代化前端工程。热衷于把复杂问题拆解成优雅的系统设计，相信好的代码自己会说话。这里收录了我最有代表性的作品——每一个都可以现场演示、源码可查。","email":"chenhao.dev@example.com","location":"杭州 · 中国","github":"https://github.com","resumeNote":"面试时可现场演示以下任意项目"}'),
+(2, 'stats', '[{"value":4,"suffix":"+","label":"年研发经验"},{"value":12,"suffix":"","label":"个完整项目"},{"value":860,"suffix":"+","label":"GitHub Stars"},{"value":30,"suffix":"+","label":"篇技术文章"}]'),
+(3, 'skills', '[{"group":"后端开发","icon":"server","items":[{"name":"Go / Gin / gRPC","level":92},{"name":"Java / Spring Boot","level":85},{"name":"Node.js / NestJS","level":88},{"name":"MySQL / Redis / Kafka","level":86}]},{"group":"前端工程","icon":"layout","items":[{"name":"TypeScript","level":90},{"name":"React / Next.js","level":87},{"name":"Vue 3 / Vite","level":84},{"name":"Canvas / WebGL 可视化","level":75}]},{"group":"架构与运维","icon":"cloud","items":[{"name":"Docker / Kubernetes","level":82},{"name":"CI/CD / GitHub Actions","level":85},{"name":"分布式系统设计","level":80},{"name":"性能调优 / 可观测性","level":78}]}]'),
+(4, 'experience', '[{"period":"2023.06 — 至今","role":"高级后端工程师","org":"某互联网科技公司 · 基础架构组","points":["主导分布式任务调度平台从 0 到 1 落地，服务 40+ 业务方","推动服务容器化与 CI/CD 标准化，发布耗时从 40min 降至 6min","负责核心链路性能优化，P99 延迟下降 63%"]},{"period":"2021.07 — 2023.05","role":"全栈开发工程师","org":"某 SaaS 创业公司","points":["独立负责协作模块前后端，支撑产品从 0 到 5 万注册用户","搭建前端组件库与工程规范，团队研发效率显著提升","参与系统从单体到微服务的拆分与灰度迁移"]},{"period":"2017.09 — 2021.06","role":"计算机科学与技术 · 本科","org":"某重点大学","points":["ACM 校队成员，区域赛铜奖","毕业设计：基于 Raft 的分布式 KV 存储（优秀毕设）"]}]'),
+(5, 'socials', '[{"name":"GitHub","icon":"github","url":"https://github.com","note":"源码与开源贡献"},{"name":"掘金","icon":"pen","url":"https://juejin.cn","note":"30+ 篇技术沉淀"},{"name":"知乎","icon":"chat","url":"https://zhihu.com","note":"系统设计专栏"},{"name":"B 站","icon":"play","url":"https://bilibili.com","note":"项目演示视频"}]');
+
+INSERT IGNORE INTO project (id, title, category, summary, background, highlights, tech_stack, cover_color, icon, repo_url, demo_url, metric, stars, sort_order, status) VALUES
+(1, 'Nova 分布式任务调度平台', '后端',
+ '支持 cron / 延时 / 依赖编排的分布式调度系统，日均调度 200 万+ 任务，故障自动转移。',
+ '公司业务中存在大量定时任务散落在各个服务里，缺乏统一管理、失败无告警、扩容困难。我主导设计并落地了这套集中式调度平台，替代了原有 17 处 crontab 与自研轮询脚本。',
+ '["基于 etcd 租约实现调度器选主与秒级故障转移，全年可用性 99.95%","时间轮 + Redis ZSet 双层延时队列，延时任务精度控制在 ±200ms","任务依赖 DAG 编排引擎，支持失败重试、超时熔断与手动补偿","Worker 心跳上报 + 一致性哈希分片，水平扩容无需停机","内置 Web 控制台：任务拓扑图、执行日志流式回放、告警接入飞书"]',
+ '["Go","etcd","gRPC","Redis","K8s"]',
+ 'cyan', 'zap', 'https://github.com', 'https://github.com', '200w+ 任务/日', 326, 1, 1),
+(2, 'SyncBoard 实时协作白板', '全栈',
+ '基于 CRDT 的多人实时协作白板，支持 50 人同时绘制、离线编辑与冲突自动合并。',
+ '远程协作场景下团队需要一块低延迟、可离线的共享白板。我用 CRDT 替代传统锁方案，从同步协议到渲染层完整实现，作为技术分享在团队内推广。',
+ '["基于 Yjs 的 CRDT 数据结构，离线编辑重连后自动合并，零冲突丢失","Canvas 分层渲染 + 脏矩形重绘，万级图形元素下保持 60fps","WebSocket 增量同步 + 操作压缩，单房间带宽占用降低 72%","光标广播、跟随模式、激光笔与版本快照回放等协作体验细节","IndexedDB 本地持久化，弱网 / 断网环境完全可用"]',
+ '["TypeScript","React","Yjs","WebSocket","Canvas"]',
+ 'violet', 'layers', 'https://github.com', 'https://github.com', '50 人同房间协作', 214, 2, 1),
+(3, 'FlashSale 高并发秒杀系统', '后端',
+ '面向瞬时流量的秒杀链路：多级缓存、异步削峰、库存防超卖，压测单机 1.2w QPS。',
+ '为深入理解高并发场景下的流量治理，我从零实现了一条完整的秒杀链路，并用 JMeter 做了多轮压测与瓶颈分析，沉淀成系列技术文章。',
+ '["Redis + Lua 原子扣减库存，配合本地缓存预热，彻底杜绝超卖","RocketMQ 异步下单削峰，数据库写入压力下降 90%","令牌桶限流 + 黑名单风控 + 答题错峰，三层流量漏斗设计","JMeter 压测报告与火焰图分析，定位并优化了 3 处锁竞争热点","接口幂等、防重放签名与库存最终一致性对账任务"]',
+ '["Java","Spring Boot","Redis","RocketMQ","Lua"]',
+ 'amber', 'cart', 'https://github.com', 'https://github.com', '12,000 QPS 单机', 158, 3, 1),
+(4, 'Prism UI 组件库', '前端',
+ '面向中后台的 React 组件库：38 个组件、暗色主题、无障碍达标，文档站含交互式示例。',
+ '团队多个中后台项目重复造轮子、风格不统一。我抽取沉淀了这套组件库，统一设计语言并配套文档站，被 3 个业务线接入使用。',
+ '["Design Token 驱动的主题系统，一键切换暗色 / 品牌色","全组件键盘导航与 ARIA 标注，通过 axe-core 无障碍检测","Tree-shaking 友好构建，按需引入单组件 gzip 后 < 6KB","Storybook 交互式文档 + 视觉回归测试，组件缺陷率下降明显","虚拟滚动表格：10 万行数据流畅滚动，内存占用稳定"]',
+ '["React","TypeScript","Rollup","Storybook","a11y"]',
+ 'magenta', 'box', 'https://github.com', 'https://github.com', '38 个生产级组件', 97, 4, 1),
+(5, 'Inkwell 静态博客引擎', '工具',
+ 'Rust 编写的极速静态站点生成器：千篇 Markdown 构建 < 1s，内置全文搜索与 RSS。',
+ '不满于现有 SSG 的构建速度与插件生态，我用 Rust 写了一个专注写作体验的博客引擎，也是自己学习系统编程的实践场。',
+ '["增量构建 + 并行渲染管线，千篇文档冷构建 0.8s、热更新 < 50ms","搜索索引编译为 WASM 在浏览器端运行，零后端全文搜索","自定义 Markdown 扩展：代码组、提示块、图表 DSL","主题模板引擎与资源指纹，Lighthouse 四项满分","完整 CLI：init / new / build / serve / deploy 一条龙"]',
+ '["Rust","WASM","Markdown","CLI"]',
+ 'green', 'book', 'https://github.com', 'https://github.com', '1000 篇构建 0.8s', 143, 5, 1),
+(6, 'Forge 脚手架 CLI', '工具',
+ '团队工程初始化 CLI：模板市场、交互式配置、Git hooks 与 CI 模板一键生成。',
+ '新仓库初始化每次都要复制粘贴配置文件，容易漏掉 lint、hooks 与 CI。我把团队工程规范固化成一条命令，新人入职当天即可提交合规代码。',
+ '["插件化模板系统，远程模板缓存与版本锁定","交互式向导 + 参数记忆，重复初始化零输入","自动生成 ESLint / husky / commitlint / GitHub Actions 配置","npm 周下载 400+，被两家公司团队内部采用","完善的单测与 e2e：核心路径覆盖率 91%"]',
+ '["Node.js","TypeScript","Commander","npm"]',
+ 'blue', 'terminal', 'https://github.com', 'https://github.com', '新项目初始化 30s', 62, 6, 1);
+
+INSERT IGNORE INTO integrated_system (id, name, description, icon, cover_color, target_url, jump_mode, ticket_param, token_secret, status, sort_order) VALUES
+(1, 'GitHub 开源主页', '全部项目源码与开源贡献，直接跳转，无需登录。', 'github', 'cyan', 'https://github.com', 'direct', 'ticket', '', 1, 1),
+(2, '示例业务系统 · Ticket 免登', '演示一次性票据单点登录：后端签发 60 秒有效票据，目标系统调校验接口换取身份。', 'shield', 'violet', 'http://127.0.0.1:8080/sso-demo.html', 'ticket', 'ticket', '', 1, 2),
+(3, '技术博客 · 掘金', '30+ 篇技术沉淀：高并发、分布式与前端工程化系列文章。', 'pen', 'green', 'https://juejin.cn', 'direct', 'ticket', '', 1, 3),
+(4, '监控面板 · JWT 透传', '演示 JWT 透传模式：按系统密钥签发 5 分钟有效的令牌，目标系统本地验签。', 'chart', 'amber', 'http://127.0.0.1:8080/sso-demo.html', 'token', 'ticket', 'demo-monitor-secret-2026', 1, 4);

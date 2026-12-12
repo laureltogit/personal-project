@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>无限进步 · 动态标志</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: #FAF9F6; }
+    main { width: min(100%, 960px); }
+    main > svg { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="200" viewBox="0 0 640 200" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">无限进步</title>
+  <desc id="logo-desc">终端图标旁，橙色光标逐字敲出无限进步，停留后循环。</desc>
+  <style>
+    .letters { clip-path: inset(0 0 0 0); animation: type 4.8s step-end infinite; }
+    .cursor { animation: move 4.8s step-end infinite, blink .64s step-end infinite; }
+    @keyframes type {
+      0% { clip-path: inset(0 100% 0 0); }
+      16.6667% { clip-path: inset(0 75% 0 0); }
+      22.5% { clip-path: inset(0 50% 0 0); }
+      28.3333% { clip-path: inset(0 25% 0 0); }
+      34.1667% { clip-path: inset(0 0 0 0); }
+      93.3333%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+    @keyframes move {
+      0% { transform: translateX(0); }
+      16.6667% { transform: translateX(40px); }
+      22.5% { transform: translateX(80px); }
+      28.3333% { transform: translateX(120px); }
+      34.1667% { transform: translateX(160px); }
+      93.3333%, 100% { transform: translateX(0); }
+    }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.001%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .letters { animation: none; }
+      .cursor { animation: none; transform: translateX(160px); }
+    }
+  </style>
+  <rect width="640" height="200" fill="#FAF9F6"/>
+  <image x="180" y="62" width="78" height="75" xlink:href="data:image/png;base64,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"/>
+  <svg x="268" y="65" width="160" height="64" viewBox="0 0 160 64" overflow="visible">
+    <g class="letters" fill="#292A26" font-family="Microsoft YaHei UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="400">
+      <text y="48" x="0 40 80 120">无限进步</text>
+    </g>
+  </svg>
+  <rect class="cursor" x="268" y="120" width="14" height="3" rx="1.5" fill="#D98968"/>
+</svg>
+</main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img" aria-label="无限进步">
+<title>无限进步</title>
+<defs><linearGradient id="tone0" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFE390"/><stop offset=".55" stop-color="#FF9961"/><stop offset="1" stop-color="#FF7266"/></linearGradient>
+<linearGradient id="tone1" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#FFB6DD"/><stop offset=".55" stop-color="#DE95FF"/><stop offset="1" stop-color="#AD9CFF"/></linearGradient>
+<linearGradient id="tone2" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#84B4FF"/><stop offset=".55" stop-color="#6FD4FF"/><stop offset="1" stop-color="#65F0DE"/></linearGradient>
+<linearGradient id="tone3" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="72" y2="102"><stop stop-color="#82EAD2"/><stop offset=".55" stop-color="#B5ED93"/><stop offset="1" stop-color="#F2F680"/></linearGradient></defs><style>@media (prefers-reduced-motion:reduce){path{animation:none!important}}
+@keyframes p0s0{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:66}9.231%{opacity:1;stroke-dashoffset:66}15.377%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p0s1{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:97}11.154%{opacity:1;stroke-dashoffset:97}18.731%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p0s2{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:105}12.308%{opacity:1;stroke-dashoffset:105}20.226%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p0s3{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:86}15.000%{opacity:1;stroke-dashoffset:86}22.056%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p1s0{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:195}14.327%{opacity:1;stroke-dashoffset:195}26.441%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p1s1{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:213}16.058%{opacity:1;stroke-dashoffset:213}28.988%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p1s2{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:30}19.135%{opacity:1;stroke-dashoffset:30}23.712%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p1s3{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:28}21.442%{opacity:1;stroke-dashoffset:28}25.882%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p1s4{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:63}20.288%{opacity:1;stroke-dashoffset:63}26.275%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s0{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:54}20.000%{opacity:1;stroke-dashoffset:54}25.612%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s1{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:66}19.423%{opacity:1;stroke-dashoffset:66}25.569%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s2{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:63}21.346%{opacity:1;stroke-dashoffset:63}27.354%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s3{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:72}22.885%{opacity:1;stroke-dashoffset:72}29.293%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s4{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:72}24.423%{opacity:1;stroke-dashoffset:72}30.831%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s5{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:59}27.115%{opacity:1;stroke-dashoffset:59}32.959%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p2s6{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:27}31.154%{opacity:1;stroke-dashoffset:27}35.500%{opacity:1;stroke-dashoffset:0}48%,56%,64%,72%{opacity:1}51%,53%,67%,69%{opacity:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s0{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:30}24.519%{opacity:1;stroke-dashoffset:30}29.050%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s1{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:66}25.481%{opacity:1;stroke-dashoffset:66}31.627%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s2{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:41}27.019%{opacity:1;stroke-dashoffset:41}32.012%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s3{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:96}28.365%{opacity:1;stroke-dashoffset:96}35.896%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s4{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:32}30.288%{opacity:1;stroke-dashoffset:32}34.889%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes p3s5{0%{opacity:1;stroke-dashoffset:0}8%{opacity:0;stroke-dashoffset:0}8.1%{opacity:0;stroke-dashoffset:91}32.212%{opacity:1;stroke-dashoffset:91}39.498%{opacity:1;stroke-dashoffset:0}100%{opacity:1;stroke-dashoffset:0}}</style>
+<rect width="256" height="256" rx="75.0345" fill="#292B27"/>
+<g transform="translate(128 128) scale(.84) translate(-128 -128)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g opacity=".32"><g transform="translate(30 25) skewX(-6)" stroke="url(#tone0)"><path d="M23 12 H77" stroke-width="9.5"/>
+<path d="M8 40 H93" stroke-width="9.5"/>
+<path d="M51 13 C51 54 39 76 11 90" stroke-width="10"/>
+<path d="M59 41 V74 Q59 88 73 88 H91" stroke-width="9.5"/></g><g transform="translate(136 25) skewX(-6)" stroke="url(#tone1)"><path d="M8 91 V12 H33 L18 43 C41 53 36 73 21 73" stroke-width="9"/>
+<path d="M63 86 L51 91 V12 H88 V49 H53" stroke-width="9.4"/>
+<path d="M67 30 H87" stroke-width="8"/>
+<path d="M91 63 L78 74" stroke-width="8.8"/>
+<path d="M65 51 Q70 78 94 90" stroke-width="9.5"/></g><g transform="translate(30 131) skewX(-6)" stroke="url(#tone2)"><path d="M7 34 L22 49 L7 64" stroke-width="9.3" stroke="#FAF9F6"/>
+<path d="M37 24 H91" stroke-width="9.2"/>
+<path d="M37 48 H88" stroke-width="9.2"/>
+<path d="M56 9 L47 68" stroke-width="9.6"/>
+<path d="M80 9 L71 68" stroke-width="9.6"/>
+<path d="M16 77 Q23 88 43 88 H60" stroke-width="9.5"/>
+<path d="M78 88 H93" stroke-width="9.5" stroke="#FFA375"/></g><g transform="translate(136 131) skewX(-6)" stroke="url(#tone3)"><path d="M22 22 V41" stroke-width="9"/>
+<path d="M50 8 V62" stroke-width="9.5"/>
+<path d="M50 18 H79" stroke-width="9.5"/>
+<path d="M8 41 H92" stroke-width="9.5"/>
+<path d="M27 57 L12 71" stroke-width="9"/>
+<path d="M87 58 Q60 90 18 90" stroke-width="10"/></g></g><g transform="translate(30 25) skewX(-6)" stroke="url(#tone0)"><path d="M23 12 H77" stroke-width="9.5" stroke-dasharray="66 132" style="animation:p0s0 5.2s linear infinite"/>
+<path d="M8 40 H93" stroke-width="9.5" stroke-dasharray="97 194" style="animation:p0s1 5.2s linear infinite"/>
+<path d="M51 13 C51 54 39 76 11 90" stroke-width="10" stroke-dasharray="105 210" style="animation:p0s2 5.2s linear infinite"/>
+<path d="M59 41 V74 Q59 88 73 88 H91" stroke-width="9.5" stroke-dasharray="86 172" style="animation:p0s3 5.2s linear infinite"/></g>
+<g transform="translate(136 25) skewX(-6)" stroke="url(#tone1)"><path d="M8 91 V12 H33 L18 43 C41 53 36 73 21 73" stroke-width="9" stroke-dasharray="195 390" style="animation:p1s0 5.2s linear infinite"/>
+<path d="M63 86 L51 91 V12 H88 V49 H53" stroke-width="9.4" stroke-dasharray="213 426" style="animation:p1s1 5.2s linear infinite"/>
+<path d="M67 30 H87" stroke-width="8" stroke-dasharray="30 60" style="animation:p1s2 5.2s linear infinite"/>
+<path d="M91 63 L78 74" stroke-width="8.8" stroke-dasharray="28 56" style="animation:p1s3 5.2s linear infinite"/>
+<path d="M65 51 Q70 78 94 90" stroke-width="9.5" stroke-dasharray="63 126" style="animation:p1s4 5.2s linear infinite"/></g>
+<g transform="translate(30 131) skewX(-6)" stroke="url(#tone2)"><path d="M7 34 L22 49 L7 64" stroke-width="9.3" stroke="#FAF9F6" stroke-dasharray="54 108" style="animation:p2s0 5.2s linear infinite"/>
+<path d="M37 24 H91" stroke-width="9.2" stroke-dasharray="66 132" style="animation:p2s1 5.2s linear infinite"/>
+<path d="M37 48 H88" stroke-width="9.2" stroke-dasharray="63 126" style="animation:p2s2 5.2s linear infinite"/>
+<path d="M56 9 L47 68" stroke-width="9.6" stroke-dasharray="72 144" style="animation:p2s3 5.2s linear infinite"/>
+<path d="M80 9 L71 68" stroke-width="9.6" stroke-dasharray="72 144" style="animation:p2s4 5.2s linear infinite"/>
+<path d="M16 77 Q23 88 43 88 H60" stroke-width="9.5" stroke-dasharray="59 118" style="animation:p2s5 5.2s linear infinite"/>
+<path d="M78 88 H93" stroke-width="9.5" stroke="#FFA375" stroke-dasharray="27 54" style="animation:p2s6 5.2s linear infinite"/></g>
+<g transform="translate(136 131) skewX(-6)" stroke="url(#tone3)"><path d="M22 22 V41" stroke-width="9" stroke-dasharray="30 60" style="animation:p3s0 5.2s linear infinite"/>
+<path d="M50 8 V62" stroke-width="9.5" stroke-dasharray="66 132" style="animation:p3s1 5.2s linear infinite"/>
+<path d="M50 18 H79" stroke-width="9.5" stroke-dasharray="41 82" style="animation:p3s2 5.2s linear infinite"/>
+<path d="M8 41 H92" stroke-width="9.5" stroke-dasharray="96 192" style="animation:p3s3 5.2s linear infinite"/>
+<path d="M27 57 L12 71" stroke-width="9" stroke-dasharray="32 64" style="animation:p3s4 5.2s linear infinite"/>
+<path d="M87 58 Q60 90 18 90" stroke-width="10" stroke-dasharray="91 182" style="animation:p3s5 5.2s linear infinite"/></g>
+</g></svg>
